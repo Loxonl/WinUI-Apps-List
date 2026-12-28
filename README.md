@@ -174,6 +174,7 @@ The following is a curated list of applications designed in alignment with the W
           <li><a href="#steam">Steam</a></li>
           <li><a href="#telegram">Telegram</a></li>
           <li><a href="#vk">VK</a></li>
+          <li><a href="#whatsapp">WhatsApp</a></li>
         </ul>
       </details>
     </li>
@@ -249,6 +250,7 @@ Last 3 apps that were recently added to list!
 - `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -1164,6 +1166,10 @@ Last 3 apps that were recently added to list!
 ### VK
 
 - `WDM` [Laney](https://apps.microsoft.com/detail/9MSPLCXVN1M5)
+
+### WhatsApp
+
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 

@@ -245,12 +245,12 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 3 apps that were recently added to list!
+Last 4 apps that were recently added to list!
 
 - `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
 - `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
 - `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
-- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
@@ -1169,7 +1169,7 @@ Last 3 apps that were recently added to list!
 
 ### WhatsApp
 
-- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
+- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
